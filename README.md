@@ -17,7 +17,7 @@ Before your own setup is complete, you can log in to our platform using the foll
 | **PyCharm Community / PyCharm** | Optional, recommended | Edits code, configures the Python environment, and runs the project | [Download PyCharm](https://www.jetbrains.com/pycharm/download/) |
 | **MySQL 8.0/8.4 LTS** | Required | Stores research data and account information | [Download MySQL Installer](https://dev.mysql.com/downloads/installer/) |
 | **Python 3.14 (64-bit)** | Required | Runs the Flask application and installs Python dependencies | [Download Python](https://www.python.org/downloads/windows/) |
-| **Microsoft Edge** | Required | Accesses the web application | [Download Google Chrome]([https://www.google.com/chrome/](https://explore.microsoft.com/en-us/edge/download?form=MA13FJ)) |
+| **Microsoft Edge** | Required | Accesses the web application | [Download Google Chrome](https://www.google.com/chrome/](https://explore.microsoft.com/en-us/edge/download?form=MA13FJ) |
 
 ## 2. Running the Platform
 
