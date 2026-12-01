@@ -23,32 +23,36 @@ Before your own setup is complete, you can log in to our platform using the foll
 
 (1)Use a Python virtual environment
 
-<img width="3522" height="1883" alt="11" src="https://github.com/user-attachments/assets/5717891c-ae2b-4b4c-ac68-0536b3ece11e" />
+<img width="3389" height="1797" alt="21" src="https://github.com/user-attachments/assets/cfd83cad-3456-45c8-bdb3-80f36566bafe" />
 
-<img width="2853" height="1825" alt="12" src="https://github.com/user-attachments/assets/e838b4c2-8809-4aa5-b702-025fad77d05c" />
-
+<img width="3384" height="1790" alt="22" src="https://github.com/user-attachments/assets/8de24970-a764-4c35-bde4-1200e35f7174" />
 
 (2)Install the dependencies
 
 pip install -r requirements.txt
 
-<img width="1984" height="1853" alt="14" src="https://github.com/user-attachments/assets/8a5789bf-c280-4e62-a904-385cd3f0f5ab" />
+<img width="3241" height="1817" alt="23" src="https://github.com/user-attachments/assets/98e798ae-308f-4ed9-972c-38687a80d0c0" />
 
-<img width="2463" height="1886" alt="13" src="https://github.com/user-attachments/assets/9d518c0b-d9ea-4f88-9abd-6e8390b795c6" />
+<img width="2532" height="1806" alt="24" src="https://github.com/user-attachments/assets/164461de-b530-45b8-b475-58028759ab6c" />
+
 
 (3)Run the project
 
  run.py
  
-<img width="2459" height="1827" alt="15" src="https://github.com/user-attachments/assets/46403bd9-5ce9-4358-bd7b-0443413f3eef" />
+<img width="2465" height="1784" alt="25" src="https://github.com/user-attachments/assets/352f199a-8079-45db-ac46-97b9eda2fad9" />
 
-（4）Log in to the platform
+（4）Log in to the platform（Register user）
 
 The default address is `http://127.0.0.1:5012`.
 
-<img width="2595" height="1117" alt="16" src="https://github.com/user-attachments/assets/376bd4f0-3c81-4a87-83d5-598a3fbb5c69" />
+<img width="3504" height="1833" alt="26" src="https://github.com/user-attachments/assets/ecb56d2c-360c-42be-a139-9ee45a5c39af" />
 
-<img width="2337" height="686" alt="17" src="https://github.com/user-attachments/assets/5c6986d4-a7b5-434d-8505-39eb101b3b12" />
+<img width="2593" height="1738" alt="27" src="https://github.com/user-attachments/assets/12f2979a-b85a-4e1d-bcea-7a31d0eceff6" />
+
+<img width="2522" height="1515" alt="28" src="https://github.com/user-attachments/assets/867464c7-599f-4099-a0d8-9649a3477e20" />
+
+<img width="3721" height="1777" alt="29" src="https://github.com/user-attachments/assets/9c9c1cb5-e7c3-4c35-836d-ea6f7d6e6c49" />
 
 ## 3. Questionnaire-to-System Variable Mapping
 
