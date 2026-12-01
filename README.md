@@ -1,29 +1,49 @@
-﻿# Behavioral Mechanisms of Colonoscopy Screening in High-Risk Colorectal Cancer Populations: Prospect Theory Edition
+# CRC-Prospect: an integrated platform for decoding colonoscopy screening behavior in high-risk populations
 
-This project is located at `D:\CRCProspectTheoryResearch-English`. It was redesigned based on the theoretical structure of the *Colorectal Cancer Screening Behavior Questionnaire for High-Risk Populations* and the doctoral dissertation *Research on Patient Healthcare-Seeking Decision-Making Based on Prospect Theory*.
+In our paper, we present CRC-Prospect, an interactive platform grounded in prospect theory that integrates questionnaire capture, construct derivation, statistical modeling, and audit-ready reporting.
 
-The platform maps the editing stage, evaluation stage, value function, weighting function, reference points, systematic biases, and risk preferences of prospect theory to willingness to undergo colonoscopy screening and actual screening behavior among high-risk colorectal cancer populations.
+Before your own setup is complete, you can log in to our platform using the following website and account credentials to view its structure and content:
 
-## 1. Theoretical Framework
+(1) Website: http://crc.longshanhq.com
 
-The model has four layers:
+(2)  Login account: admin
 
-1. **Individual and external factors**: age, sex, education, marital status, medical insurance, income, family history, chronic disease, health literacy, self-efficacy, service accessibility, and policy support.
-2. **Information cognition and editing**: representativeness heuristic, availability heuristic, anchoring and adjustment, disease cognition, health value accounts, and cost/time/risk reference points.
-3. **Evaluation and preference**: certainty effect, reflection effect, isolation effect, and risk aversion.
-4. **Screening decision outcomes**: screening intention over the next six months, hospital level, screening method, timing decision, and actual colonoscopy participation.
+    Password: 1264383161CRC
 
-The theoretical pathway is:
+##1.Software Installation
+| Software | Requirement | Purpose | Official Download |
+|---|---|---|---|
+| **PyCharm Community / PyCharm** | Optional, recommended | Edits code, configures the Python environment, and runs the project | [Download PyCharm](https://www.jetbrains.com/pycharm/download/) |
+| **MySQL Community Server 8.0/8.4 LTS** | Required | Stores research data and account information | [Download MySQL Installer](https://dev.mysql.com/downloads/installer/)) |
+| **Python 3.14 (64-bit)** | Required | Runs the Flask application and installs Python dependencies | [Download Python](https://www.python.org/downloads/windows/) |
+| **Microsoft Edge or Google Chrome** | Required | Accesses the web application | [Download Google Chrome](https://www.google.com/chrome/) |
 
-```text
-Individual and external factors + Systematic biases
-        ↓
-Belief structure + Risk preference → Decision reference point
-        ↓
-Screening intention → Actual screening behavior
-```
+##2. Running the Platform
 
-## 2. Questionnaire-to-System Variable Mapping
+(1)Use a Python virtual environment
+
+<img width="3522" height="1883" alt="11" src="https://github.com/user-attachments/assets/5717891c-ae2b-4b4c-ac68-0536b3ece11e" />
+
+<img width="2853" height="1825" alt="12" src="https://github.com/user-attachments/assets/e838b4c2-8809-4aa5-b702-025fad77d05c" />
+
+
+(2)Install the dependencies
+
+pip install -r requirements.txt
+
+<img width="1984" height="1853" alt="14" src="https://github.com/user-attachments/assets/8a5789bf-c280-4e62-a904-385cd3f0f5ab" />
+
+<img width="2463" height="1886" alt="13" src="https://github.com/user-attachments/assets/9d518c0b-d9ea-4f88-9abd-6e8390b795c6" />
+
+(3)Run the project
+
+ run.py
+ 
+<img width="2459" height="1827" alt="15" src="https://github.com/user-attachments/assets/46403bd9-5ce9-4358-bd7b-0443413f3eef" />
+
+The default address is `http://127.0.0.1:5012`.
+
+## 3. Questionnaire-to-System Variable Mapping
 
 | Questionnaire section | System variables | Research location |
 | --- | --- | --- |
@@ -39,7 +59,7 @@ Screening intention → Actual screening behavior
 
 Names, national ID numbers, contact information, signatures, and residential addresses are not written to the study database. The import process detects and rejects these fields.
 
-## 3. Main Functional Modules
+## 4. Main Functional Modules
 
 - **Dashboard**: study participants, screening willingness, actual screening, bias levels, and main barriers.
 - **Study Participants and Baseline**: demographics, region, medical insurance, income, family history, and health status.
@@ -56,7 +76,7 @@ Names, national ID numbers, contact information, signatures, and residential add
 - **Questionnaire Data Import and Quality Control**: CSV/XLSX import, template download, PII blocking, and row-level transactions.
 - **Audit and Account Management**: RBAC, MFA, SSO, account approval, and a tamper-evident audit chain.
 
-## 4. Data Tables
+## 5. Data Tables
 
 | Table | Purpose |
 | --- | --- |
@@ -71,7 +91,7 @@ Names, national ID numbers, contact information, signatures, and residential add
 | `t_data_lock` | Data lock records |
 | `t_user` | Platform accounts and authentication information |
 
-## 5. Simulated Data
+## 6. Simulated Data
 
 The project uses reproducible simulated data. The data-generating function is located at:
 
@@ -85,32 +105,3 @@ By default, it generates 1,600 simulated study participants. The random seed is 
 - Health literacy, self-efficacy, disease cognition, and service accessibility increase willingness to undergo screening.
 - Decision reference points and policy support promote conversion from intention to behavior.
 - Certainty and reflection effects alter risk choices and screening behavior.
-
-## 6. Running the Platform
-
-Use a Python virtual environment and install the dependencies:
-
-```bash
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe manage.py init
-.\.venv\Scripts\python.exe manage.py seed
-.\.venv\Scripts\python.exe manage.py status
-.\.venv\Scripts\python.exe run.py
-```
-
-The default address is `http://127.0.0.1:5012`.
-
-## 7. Database and Security
-
-- Default database: `crc_prospect_en`.
-- Application database account: `crc_app`.
-- Local credential files are stored in `app/data/` and must not be committed to version control.
-- The platform supports MFA, OIDC single sign-on, configurable self-registration, and optional administrator approval (`CRC_REGISTRATION_REQUIRES_APPROVAL=1`).
-- Self-registration is activated immediately by default; set `CRC_REGISTRATION_REQUIRES_APPROVAL=1` to require administrator review.
-- Account creation, import, review, export, and account-management actions are written to the audit log.
-- Data import and research-data writes are blocked while data are locked.
-
-## 8. Important Notice
-
-This project uses simulated data to demonstrate prospect-theory decision-making mechanisms and platform functions. It must not be used for clinical diagnosis or real-world policy inference. Formal applications require ethics-approved questionnaire data and compliance with data-minimization and local privacy regulations.
