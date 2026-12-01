@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CRC Prospect Theory project secrets and local runtime data
+app/data/*
+!app/data/.gitkeep
+data/*
+!data/.gitkeep
+.idea/
+.typography-qa-chrome/
+*.tmp
