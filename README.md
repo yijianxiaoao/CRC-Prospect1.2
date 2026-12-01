@@ -23,7 +23,8 @@ Before your own setup is complete, you can log in to our platform using the foll
 
 (1)Use a Python virtual environment
 
-<img width="3389" height="1797" alt="21" src="https://github.com/user-attachments/assets/cfd83cad-3456-45c8-bdb3-80f36566bafe" />
+<img width="3542" height="1858" alt="21" src="https://github.com/user-attachments/assets/9d94e890-9afb-4f47-a473-58f4cbb3237c" />
+
 
 <img width="3384" height="1790" alt="22" src="https://github.com/user-attachments/assets/8de24970-a764-4c35-bde4-1200e35f7174" />
 
