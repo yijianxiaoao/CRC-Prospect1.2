@@ -1,4 +1,4 @@
-# CRC-Prospect: an integrated platform for decoding colonoscopy screening behavior in high-risk populations
+﻿# CRC-Prospect: an integrated platform for decoding colonoscopy screening behavior in high-risk populations
 
 In our paper, we present CRC-Prospect, an interactive platform grounded in prospect theory that integrates questionnaire capture, construct derivation, statistical modeling, and audit-ready reporting.
 
@@ -10,15 +10,16 @@ Before your own setup is complete, you can log in to our platform using the foll
 
     Password: 1264383161CRC
 
-##1.Software Installation
+## 1. Software Installation
+
 | Software | Requirement | Purpose | Official Download |
 |---|---|---|---|
 | **PyCharm Community / PyCharm** | Optional, recommended | Edits code, configures the Python environment, and runs the project | [Download PyCharm](https://www.jetbrains.com/pycharm/download/) |
-| **MySQL Community Server 8.0/8.4 LTS** | Required | Stores research data and account information | [Download MySQL Installer](https://dev.mysql.com/downloads/installer/)) |
+| **MySQL 8.0/8.4 LTS** | Required | Stores research data and account information | [Download MySQL Installer](https://dev.mysql.com/downloads/installer/) |
 | **Python 3.14 (64-bit)** | Required | Runs the Flask application and installs Python dependencies | [Download Python](https://www.python.org/downloads/windows/) |
-| **Microsoft Edge or Google Chrome** | Required | Accesses the web application | [Download Google Chrome](https://www.google.com/chrome/) |
+| ** Google Chrome** | Required | Accesses the web application | [Download Google Chrome](https://www.google.com/chrome/) |
 
-##2. Running the Platform
+## 2. Running the Platform
 
 (1)Use a Python virtual environment
 
@@ -41,7 +42,13 @@ pip install -r requirements.txt
  
 <img width="2459" height="1827" alt="15" src="https://github.com/user-attachments/assets/46403bd9-5ce9-4358-bd7b-0443413f3eef" />
 
+（4）Log in to the platform
+
 The default address is `http://127.0.0.1:5012`.
+
+<img width="2595" height="1117" alt="16" src="https://github.com/user-attachments/assets/376bd4f0-3c81-4a87-83d5-598a3fbb5c69" />
+
+<img width="2337" height="686" alt="17" src="https://github.com/user-attachments/assets/5c6986d4-a7b5-434d-8505-39eb101b3b12" />
 
 ## 3. Questionnaire-to-System Variable Mapping
 
@@ -99,9 +106,10 @@ The project uses reproducible simulated data. The data-generating function is lo
 app/service/seed.py
 ```
 
-By default, it generates 1,600 simulated study participants. The random seed is `20260929`. The model includes the following relationships:
+By default, it generates 1,600 simulated study participants. The model includes the following relationships:
 
 - Representativeness, availability, and anchoring biases reduce screening intention.
 - Health literacy, self-efficacy, disease cognition, and service accessibility increase willingness to undergo screening.
 - Decision reference points and policy support promote conversion from intention to behavior.
 - Certainty and reflection effects alter risk choices and screening behavior.
+
