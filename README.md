@@ -1,4 +1,4 @@
-﻿# CRC-Prospect: an integrated platform for decoding colonoscopy screening behavior in high-risk populations
+﻿# CRC-PROSPECT: A platform for behavioral analysis and visualization of colonoscopy screening in high-risk populations
 
 In our paper, we present CRC-Prospect, an interactive platform grounded in prospect theory that integrates questionnaire capture, construct derivation, statistical modeling, and audit-ready reporting.
 
